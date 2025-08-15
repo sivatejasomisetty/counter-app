@@ -1,0 +1,59 @@
+body{
+    background-color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    box-sizing: border-box;
+}
+.container{
+   
+    display: flex;
+    border: 1px solid black;
+    flex-direction: column;
+    text-align: center;
+    height: 350px;
+    width: 300px;
+    border-radius: 7px;
+}
+.countsection
+{
+    height: 70%;
+    background-color:#FAF9EE;
+}
+#count{
+  
+    font-weight: 500;
+    font-size: 4rem;
+    height: 75px;
+}
+.incedecr-section{
+    display:flex;
+    height: 30%;
+    gap: 10%;
+    align-items: center;
+    justify-content: center;
+    background-color:#A2AF9B;
+    margin-top: none;
+
+}
+
+button{
+    height: 30px;
+    cursor: pointer;
+    color:white;
+    font-weight: 300;
+    border: none;
+    border-radius: 7px;
+
+}
+button:hover{
+    scale: 1.1;
+    font-weight: 500;
+}
+#incr{
+    background-color: green;
+}
+#decr{
+    background-color: red;
+}
